@@ -311,7 +311,7 @@ end
     | ACT | Mid-Atlantic to Northeast US | <https://www.theactnetwork.com/>
     | iTAG | Gulf of Mexico | <https://myfwc.com/research/saltwater/telemetry/itag/>
     | PIRAT | Pacific Islands | <https://piratnetwork.org/>
-    | GLATOS | Great Lakes | <https://glatos.glos.us/>
+    | GLATOS | Great Lakes | <https://glatos.org/>
     | N-PAcT | Northeast Pacific | <https://npact.aoos.org/> 
 
 
